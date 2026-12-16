@@ -5,6 +5,7 @@ gradient contrast, DGC) of rat, mouse and human brain slices.
 
 | Resource | Link |
 |---|---|
+| Preprint | bioRxiv, https://doi.org/10.64898/2026.12.14.773853 |
 | XSoma3D dataset (240 annotated 3D stacks, train/val/test split) | Zenodo, https://doi.org/10.5281/zenodo.19812777 |
 | Trained models (all methods and training sets) | Hugging Face, https://huggingface.co/Podtyazhki1337/3d-neurons-segmentation |
 | Code | this repository; its releases are archived on Zenodo, https://doi.org/10.5281/zenodo.24320772 (resolves to the latest release) |
@@ -151,9 +152,27 @@ The training settings of the released models are listed in Supplementary Table S
 
 ## Citation
 
-If you use the data, code or models, please cite the associated publication (reference to be added on
-publication), the XSoma3D dataset (https://doi.org/10.5281/zenodo.19812777) and, for the code, its Zenodo archive
-(https://doi.org/10.5281/zenodo.24320772).
+If you use the data, code or models, please cite the preprint
+
+> Pál V, Maiurov M, Péterfi Z, Stellato M, Barzó P, Molnár G, Tamás G, Piccinini F, Horváth P. XSoma3D a large
+> scale neuronal dataset revealing cross species generalization in label free microscopy. bioRxiv (2026).
+> https://doi.org/10.64898/2026.12.14.773853
+
+```bibtex
+@article{pal2026xsoma3d,
+  title   = {XSoma3D a large scale neuronal dataset revealing cross species generalization in label free microscopy},
+  author  = {P{\'a}l, Viktor and Maiurov, Miroslav and P{\'e}terfi, Zolt{\'a}n and Stellato, Mariachiara and
+             Barz{\'o}, P{\'a}l and Moln{\'a}r, G{\'a}bor and Tam{\'a}s, G{\'a}bor and Piccinini, Filippo and
+             Horv{\'a}th, P{\'e}ter},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.12.14.773853},
+  url     = {https://doi.org/10.64898/2026.12.14.773853}
+}
+```
+
+together with the XSoma3D dataset (https://doi.org/10.5281/zenodo.19812777) and, for the code, its Zenodo archive
+(https://doi.org/10.5281/zenodo.24320772). The reference of the journal article will be added on publication.
 
 ## License
 

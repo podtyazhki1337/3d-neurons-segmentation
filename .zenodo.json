@@ -1,7 +1,7 @@
 {
   "title": "3d-neurons-segmentation: code for the XSoma3D dataset and benchmark",
   "upload_type": "software",
-  "description": "<p>Code accompanying the article “XSoma3D a large scale neuronal dataset revealing cross species generalization in label free microscopy”. It contains the training code of the benchmarked methods (nnU-Net v2, 3D U-Net, StarDist3D, Cellpose 3, Cellpose-SAM, micro-SAM), the evaluation scripts and the <code>neuroseg</code> package, which downloads the XSoma3D dataset from Zenodo, loads the trained models from Hugging Face and reproduces the reported test results, including the transfer and pooling experiments of nnU-Net v2 and Cellpose-SAM.</p><p>Dataset: https://doi.org/10.5281/zenodo.19812777. Trained models: https://huggingface.co/Podtyazhki1337/3d-neurons-segmentation.</p>",
+  "description": "<p>Code accompanying the article “XSoma3D a large scale neuronal dataset revealing cross species generalization in label free microscopy” (preprint: <a href=\"https://doi.org/10.64898/2026.12.14.773853\">https://doi.org/10.64898/2026.12.14.773853</a>). It contains the training code of the benchmarked methods (nnU-Net v2, 3D U-Net, StarDist3D, Cellpose 3, Cellpose-SAM, micro-SAM), the evaluation scripts and the <code>neuroseg</code> package, which downloads the XSoma3D dataset from Zenodo, loads the trained models from Hugging Face and reproduces the reported test results, including the transfer and pooling experiments of nnU-Net v2 and Cellpose-SAM.</p><p>Dataset: https://doi.org/10.5281/zenodo.19812777. Trained models: https://huggingface.co/Podtyazhki1337/3d-neurons-segmentation.</p>",
   "creators": [
     {
       "name": "Maiurov, Miroslav",
@@ -60,6 +60,12 @@
     "micro-SAM"
   ],
   "related_identifiers": [
+    {
+      "identifier": "10.64898/2026.12.14.773853",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
     {
       "identifier": "10.5281/zenodo.19812777",
       "relation": "references",
