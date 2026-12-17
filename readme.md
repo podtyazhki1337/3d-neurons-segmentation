@@ -154,20 +154,22 @@ The training settings of the released models are listed in Supplementary Table S
 
 If you use the data, code or models, please cite the preprint
 
-> Pál V, Maiurov M, Péterfi Z, Stellato M, Barzó P, Molnár G, Tamás G, Piccinini F, Horváth P. XSoma3D a large
-> scale neuronal dataset revealing cross species generalization in label free microscopy. bioRxiv (2026).
+> Pál V\*, Maiurov M\*, Péterfi Z, Stellato M, Barzó P, Molnár G, Tamás G, Piccinini F, Horváth P. XSoma3D a
+> large scale neuronal dataset revealing cross species generalization in label free microscopy. bioRxiv (2026).
 > https://doi.org/10.64898/2026.12.14.773853
+
+\* These authors contributed equally.
 
 ```bibtex
 @article{pal2026xsoma3d,
   title   = {XSoma3D a large scale neuronal dataset revealing cross species generalization in label free microscopy},
-  author  = {P{\'a}l, Viktor and Maiurov, Miroslav and P{\'e}terfi, Zolt{\'a}n and Stellato, Mariachiara and
-             Barz{\'o}, P{\'a}l and Moln{\'a}r, G{\'a}bor and Tam{\'a}s, G{\'a}bor and Piccinini, Filippo and
-             Horv{\'a}th, P{\'e}ter},
+  author  = {Pál, Viktor and Maiurov, Miroslav and Péterfi, Zoltán and Stellato, Mariachiara and Barzó, Pál and
+             Molnár, Gábor and Tamás, Gábor and Piccinini, Filippo and Horváth, Péter},
   journal = {bioRxiv},
   year    = {2026},
   doi     = {10.64898/2026.12.14.773853},
-  url     = {https://doi.org/10.64898/2026.12.14.773853}
+  url     = {https://doi.org/10.64898/2026.12.14.773853},
+  note    = {Viktor Pál and Miroslav Maiurov contributed equally}
 }
 ```
 
